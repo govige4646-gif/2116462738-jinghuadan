@@ -1,0 +1,206 @@
+<ThingDefs><List>
+ 	<ThingDef Type="Item" Name="Item_jinghuadan" Parent="DanBase">
+		<ThingName>吐纳精华丹</ThingName>
+		<TexPath>res\Sprs\object\object_PINGdanyao04</TexPath>
+		<Color>cc0000</Color>
+		<Desc>体修吞噬,可得:九阳,玄月,四季,永夜等七个精华,200精元</Desc>	
+		<Rate>1</Rate>
+		<Beauty>5</Beauty>
+		<Item Lable="Dan">
+			<BeMade>
+				<WorkToMake>20</WorkToMake>
+				<CostItems>
+					<Item name="Item_Pear" count="1" />
+				</CostItems>
+			</BeMade> 
+			<DevourDatas>
+				<li Name="Item_BodyPractice_JiuYang" Count="10" Rate="1"/>
+				<li Name="Item_BodyPractice_XuanYue" Count="10" Rate="1"/>
+				<li Name="Item_BodyPractice_Chun" Count="10" Rate="1"/>
+				<li Name="Item_BodyPractice_Xia" Count="10" Rate="1"/>
+				<li Name="Item_BodyPractice_Qiu" Count="10" Rate="1"/>
+				<li Name="Item_BodyPractice_Dong" Count="10" Rate="1"/>
+				<li Name="Item_BodyPractice_YongYe" Count="10" Rate="1"/>
+			</DevourDatas> 
+			<Food>
+				<PracticeNutrition>200</PracticeNutrition>
+			</Food>
+		</Item>
+	</ThingDef>
+	
+ 	<ThingDef Type="Item" Name="Item_jinghuadan2" Parent="DanBase">
+		<ThingName>高等精华丹</ThingName>
+		<TexPath>res\Sprs\object\object_PINGdanyao04</TexPath>
+		<Color>00cc00</Color>
+		<Desc>体修吞噬,可得:太虚,紫气,劫灭,太阴,太阳等五个精华,200精元</Desc>	
+		<Rate>1</Rate>
+		<Beauty>5</Beauty>
+		<Item Lable="Dan">
+			<BeMade>
+				<WorkToMake>20</WorkToMake>
+				<CostItems>
+					<Item name="Item_Pear" count="1" />
+				</CostItems>
+			</BeMade> 
+			<DevourDatas>
+				<li Name="Item_BodyPractice_TaiXu" Count="10" Rate="1"/>
+				<li Name="Item_BodyPractice_XuanTian" Count="10" Rate="1"/>
+				<li Name="Item_BodyPractice_JieMie" Count="10" Rate="1"/>
+				<li Name="Item_BodyPractice_TaiYang" Count="10" Rate="1"/>
+				<li Name="Item_BodyPractice_TaiYin" Count="10" Rate="1"/>
+			</DevourDatas> 
+			<Food>
+				<PracticeNutrition>200</PracticeNutrition>
+			</Food>
+		</Item>
+	</ThingDef>
+ 	<ThingDef Type="Item" Name="Item_jinghuadan3" Parent="DanBase">
+		<ThingName>古兽精华丹</ThingName>
+		<TexPath>res\Sprs\object\object_PINGdanyao04</TexPath>
+		<Color>0000cc</Color>
+		<Desc>体修吞噬,可得:蛟龙,凶凤,烛龙,古兽精血,古兽骨粉等五个精华,200精元</Desc>	
+		<Rate>1</Rate>
+		<Beauty>5</Beauty>
+		<Item Lable="Dan">
+			<BeMade>
+				<WorkToMake>20</WorkToMake>
+				<CostItems>
+					<Item name="Item_Pear" count="1" />
+				</CostItems>
+			</BeMade> 
+			<DevourDatas>
+				<li Name="Item_BodyPractice_JiaoLongYuanJing" Count="10" Rate="1"/>
+				<li Name="Item_BodyPractice_XiongFengYuanJing" Count="10" Rate="1"/>
+				<li Name="Item_BodyPractice_ZhuLongYuanJing" Count="10" Rate="1"/>
+				<li Name="Item_BodyPractice_GuShouJingXue" Count="10" Rate="1"/>
+				<li Name="Item_BodyPractice_GuShouGuFen" Count="10" Rate="1"/>
+			</DevourDatas> 
+			<Food>
+				<PracticeNutrition>200</PracticeNutrition>
+			</Food>
+		</Item>
+	</ThingDef>
+
+ 	<ThingDef Type="Item" Name="Item_jinghuadan4" Parent="DanBase">
+		<ThingName>五行精华丹</ThingName>
+		<TexPath>res\Sprs\object\object_PINGdanyao04</TexPath>
+		<Color>cccc00</Color>
+		<Desc>体修吞噬,可得:先天五行等五个精华,200精元</Desc>	
+		<Rate>1</Rate>
+		<Beauty>5</Beauty>
+		<Item Lable="Dan">
+			<BeMade>
+				<WorkToMake>20</WorkToMake>
+				<CostItems>
+					<Item name="Item_Pear" count="1" />
+				</CostItems>
+			</BeMade> 
+			<DevourDatas>
+				<li Name="Item_BodyPractice_EXJin" Count="10" Rate="1"/>
+				<li Name="Item_BodyPractice_EXMu" Count="10" Rate="1"/>
+				<li Name="Item_BodyPractice_EXShui" Count="10" Rate="1"/>
+				<li Name="Item_BodyPractice_EXHuo" Count="10" Rate="1"/>
+				<li Name="Item_BodyPractice_EXTu" Count="10" Rate="1"/>
+			</DevourDatas> 
+			<Food>
+				<PracticeNutrition>200</PracticeNutrition>
+			</Food>
+		</Item>
+	</ThingDef>
+	
+ 	<ThingDef Type="Item" Name="Item_jinghuadan5" Parent="DanBase">
+		<ThingName>中等精华丹</ThingName>
+		<TexPath>res\Sprs\object\object_PINGdanyao04</TexPath>
+		<Color>c71585</Color>
+		<Desc>体修吞噬,可得:大妖,死灵,污秽,造化,无形等五个精华,200精元</Desc>	
+		<Rate>1</Rate>
+		<Beauty>5</Beauty>
+		<Item Lable="Dan">
+			<BeMade>
+				<WorkToMake>20</WorkToMake>
+				<CostItems>
+					<Item name="Item_Pear" count="1" />
+				</CostItems>
+			</BeMade> 
+			<DevourDatas>
+				<li Name="Item_BodyPractice_DaYaoYuanJing" Count="10" Rate="1"/>
+				<li Name="Item_BodyPractice_ShengMingLv3" Count="10" Rate="1"/>
+				<li Name="Item_BodyPractice_SiWang" Count="10" Rate="1"/>
+				<li Name="Item_BodyPractice_WuHui" Count="10" Rate="1"/>
+				<li Name="Item_BodyPractice_WuXing" Count="10" Rate="1"/>
+			</DevourDatas> 
+			<Food>
+				<PracticeNutrition>200</PracticeNutrition>
+			</Food>
+		</Item>
+	</ThingDef>
+
+ 	<ThingDef Type="Item" Name="Item_jinghuadan6" Parent="DanBase">
+		<ThingName>超级精华丹</ThingName>
+		<TexPath>res\Sprs\object\object_PINGdanyao04</TexPath>
+		<Color>000000</Color>
+		<Desc>体修吞噬,可得所有精华1000,5000精元</Desc>	
+		<Rate>1</Rate>
+		<Beauty>5</Beauty>
+		<Item Lable="Dan">
+			<BeMade>
+				<WorkToMake>20</WorkToMake>
+				<CostItems>
+					<Item name="Item_Pear" count="1" />
+				</CostItems>
+			</BeMade> 
+			<DevourDatas>
+				<li Name="Item_BodyPractice_TaiXu" Count="1000" Rate="1"/>
+				<li Name="Item_BodyPractice_XuanTian" Count="1000" Rate="1"/>
+				<li Name="Item_BodyPractice_JieMie" Count="1000" Rate="1"/>
+				<li Name="Item_BodyPractice_JiuYang" Count="1000" Rate="1"/>
+				<li Name="Item_BodyPractice_XuanYue" Count="1000" Rate="1"/>
+				
+				<li Name="Item_BodyPractice_TaiYang" Count="1000" Rate="1"/>
+				<li Name="Item_BodyPractice_TaiYin" Count="1000" Rate="1"/>
+
+				<li Name="Item_BodyPractice_EXJin" Count="1000" Rate="1"/>
+				<li Name="Item_BodyPractice_EXMu" Count="1000" Rate="1"/>
+				<li Name="Item_BodyPractice_EXShui" Count="1000" Rate="1"/>
+				<li Name="Item_BodyPractice_EXHuo" Count="1000" Rate="1"/>
+				<li Name="Item_BodyPractice_EXTu" Count="1000" Rate="1"/>
+
+				<li Name="Item_BodyPractice_Jin" Count="1000" Rate="1"/>
+				<li Name="Item_BodyPractice_Mu" Count="1000" Rate="1"/>
+				<li Name="Item_BodyPractice_Shui" Count="1000" Rate="1"/>
+				<li Name="Item_BodyPractice_Huo" Count="1000" Rate="1"/>
+				<li Name="Item_BodyPractice_Tu" Count="1000" Rate="1"/>
+				
+				<li Name="Item_BodyPractice_FengShuiLing" Count="1000" Rate="1"/>
+				<li Name="Item_BodyPractice_FengShuiSha" Count="1000" Rate="1"/>
+				<li Name="Item_BodyPractice_WuHui" Count="1000" Rate="1"/>
+				<li Name="Item_BodyPractice_DaYaoYuanJing" Count="1000" Rate="1"/>
+				<li Name="Item_BodyPractice_YongYe" Count="1000" Rate="1"/>
+
+				<li Name="Item_BodyPractice_Chun" Count="1000" Rate="1"/>
+				<li Name="Item_BodyPractice_Xia" Count="1000" Rate="1"/>
+				<li Name="Item_BodyPractice_Qiu" Count="1000" Rate="1"/>
+				<li Name="Item_BodyPractice_Dong" Count="1000" Rate="1"/>
+
+				<li Name="Item_BodyPractice_JiaoLongYuanJing" Count="1000" Rate="1"/>
+				<li Name="Item_BodyPractice_XiongFengYuanJing" Count="1000" Rate="1"/>
+				<li Name="Item_BodyPractice_ZhuLongYuanJing" Count="1000" Rate="1"/>
+				<li Name="Item_BodyPractice_GuShouJingXue" Count="1000" Rate="1"/>
+				<li Name="Item_BodyPractice_GuShouGuFen" Count="1000" Rate="1"/>
+
+				<li Name="Item_BodyPractice_ShengMingLv1" Count="1000" Rate="1"/>
+				<li Name="Item_BodyPractice_ShengMingLv2" Count="1000" Rate="1"/>
+				<li Name="Item_BodyPractice_ShengMingLv3" Count="1000" Rate="1"/>
+				<li Name="Item_BodyPractice_SiWang" Count="1000" Rate="1"/>
+				<li Name="Item_BodyPractice_WuXing" Count="1000" Rate="1"/>
+
+				<li Name="Item_BodyPractice_XianDaoJingHua" Count="1000" Rate="1"/>
+
+			</DevourDatas> 
+			<Food>
+				<PracticeNutrition>5000</PracticeNutrition>
+			</Food>
+		</Item>
+	</ThingDef>
+
+</List></ThingDefs>

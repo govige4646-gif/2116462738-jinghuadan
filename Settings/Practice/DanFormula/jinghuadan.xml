@@ -1,0 +1,44 @@
+<DanFormulas><List>
+	<Dan Name="jinghuadan">
+		<Normal>1</Normal>
+		<ItemName>Item_jinghuadan</ItemName>
+		<Level>1</Level>
+		<SuccessRate>1</SuccessRate>
+		<Count>10</Count>
+	</Dan>
+	<Dan Name="jinghuadan2">
+		<Normal>1</Normal>
+		<ItemName>Item_jinghuadan2</ItemName>
+		<Level>1</Level>
+		<SuccessRate>1</SuccessRate>
+		<Count>10</Count>
+	</Dan>
+	<Dan Name="jinghuadan3">
+		<Normal>1</Normal>
+		<ItemName>Item_jinghuadan3</ItemName>
+		<Level>1</Level>
+		<SuccessRate>1</SuccessRate>
+		<Count>10</Count>
+	</Dan>
+	<Dan Name="jinghuadan4">
+		<Normal>1</Normal>
+		<ItemName>Item_jinghuadan4</ItemName>
+		<Level>1</Level>
+		<SuccessRate>1</SuccessRate>
+		<Count>10</Count>
+	</Dan>
+	<Dan Name="jinghuadan5">
+		<Normal>1</Normal>
+		<ItemName>Item_jinghuadan5</ItemName>
+		<Level>1</Level>
+		<SuccessRate>1</SuccessRate>
+		<Count>10</Count>
+	</Dan>
+	<Dan Name="jinghuadan6">
+		<Normal>1</Normal>
+		<ItemName>Item_jinghuadan6</ItemName>
+		<Level>1</Level>
+		<SuccessRate>1</SuccessRate>
+		<Count>20</Count>
+	</Dan>
+</List></DanFormulas>
